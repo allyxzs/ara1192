@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1192">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a5f3fc"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#04141d"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="4"/>
+<line x1="70" y1="42" x2="70" y2="168" stroke="#155e75" stroke-width="7" stroke-linecap="round"/>
+<g fill="#a5f3fc" stroke="#ecfeff" stroke-width="2">
+<rect x="58" y="48" width="24" height="24" rx="4" transform="rotate(45 70 60)"/>
+<rect x="58" y="88" width="24" height="24" rx="4" transform="rotate(45 70 100)" fill="#f0abfc"/>
+<rect x="58" y="128" width="24" height="24" rx="4" transform="rotate(45 70 140)"/>
+</g>
+<path d="M105 140 C130 105,150 150,175 105" fill="none" stroke="url(#g)" stroke-width="10" stroke-linecap="round"/>
+<circle cx="105" cy="140" r="9" fill="#ecfeff"/><circle cx="175" cy="105" r="9" fill="#67e8f9"/>
+<text x="120" y="208" text-anchor="middle" font-family="monospace" font-size="30" font-weight="700" fill="#ecfeff">ARA 1192</text>
+</svg>
